@@ -15,6 +15,7 @@ const subbtn_deformidades = document.getElementById("deformidades");
 const subbtn_porteo = document.getElementById("porteo");
 const subbtn_vacunas = document.getElementById("vacunas");
 const subbtn_gateo = document.getElementById("gateo");
+const subbtn_chupete = document.getElementById("chupete");
 const subbtn_mbl_redLight = document.getElementById("mbl-LuzRoja");
 const subbtn_mbl_chatGPT = document.getElementById("mbl-ChatGPT");
 const subbtn_mbl_tTime = document.getElementById("mbl-tummyTime");
@@ -26,6 +27,7 @@ const subbtn_mbl_deformidades = document.getElementById("mbl-deformidades");
 const subbtn_mbl_porteo = document.getElementById("mbl-porteo");
 const subbtn_mbl_vacunas = document.getElementById("mbl-vacunas");
 const subbtn_mbl_gateo = document.getElementById("mbl-gateo");
+const subbtn_mbl_chupete = document.getElementById("mbl-chupete");
 const postText = document.querySelector(".text");
 const sideBar = document.querySelector(".mbl-side-bar");
 const sideBarBtn = document.querySelector(".button");
@@ -33,7 +35,186 @@ const plusSign = document.getElementById("plus");
 const minusSign = document.getElementById("minus");
 const footer = document.querySelector(".footer");
 
-const latestPost = `<h4>El gateo: ¿hito prescindible o experiencia clave en el desarrollo?</h4>
+const latestPost = `<h4>El chupete: no es el problema… pero tampoco es neutro</h4>
+
+  <p>¿Lo estás usando porque ayuda… o porque no sabes qué más hacer en ese momento?</p>
+
+  <p>Hay decisiones pequeñas que generan dudas enormes.El chupete es una de ellas. Y no por el objeto en sí, sino por lo que puede ayudar (o interferir) en algo mucho más profundo: la succión, la regulación, el vínculo y el desarrollo.
+</p>
+
+<p>Te cuento algo honestamente: cuando veo a un bebé con chupete, no me es indiferente. No porque esté “mal”, sino porque automáticamente me fijo en <b>qué tipo de chupete usa, cuándo lo usa y para qué.</b></p>
+
+<p>Y ahí es donde muchas veces empiezan los matices importantes.</p>
+
+<h5>
+  No es lo mismo un uso puntual… que un recurso constante
+</h5>
+              
+<p>
+Hay algo que veo muy a menudo, bebés que tienen el chupete como respuesta para todo: llanto, sueño, incomodidad, aburrimiento…
+</p>
+              
+<p>Y darnos cuenta, dejamos de preguntarnos <b>qué necesita realmente.</b></p>
+
+<p>Porque el chupete puede calmar, sí. Pero a veces solo silencia lo que el bebé intenta contarnos:</p>
+    
+  <ul>
+    <li>🌸 Hambre o necesidad de succión nutritiva </li>
+    <li>🌸 Necesidad de contacto y regulación con el adulto</li>
+    <li>🌸 Incomodidad digestiva (gases, cólicos) </li>
+    <li>🌸 Dificultades en la coordinación de la succión </li>
+  </ul>
+
+<p>No es dramatizar.<br>
+Es entender que no siempre calma… a veces simplemente silencia.
+</p>
+
+<h5>Momentos donde sí puede ser un aliado</h5>
+ <p>Y esto también es importante decirlo, el chupete puede tener su lugar. </p>
+ <p>Si tu bebé está muy frustrado, has probado otras formas de calmarle (contacto, movimiento, pecho) y aun así necesita algo más para autorregularse, el chupete puede ayudar.</p>
+ <p>Para dormir, las guías lo contemplan una vez establecida la lactancia, por su relación con un menor riesgo de muerte súbita. Eso sí: que sea una decisión consciente y no un automático.</p>
+ 
+  <p>Porque no es lo mismo ofrecerlo en esas situaciones de forma consciente que ofrecerlo de forma automática cuando el bebé ya está tranquilo, o usarlo para dormir aunque no lo esté pidiendo.</p>
+  
+  <p>Ese uso más constante es el que más veo que se asocia a:</p>
+   <ul>
+    <li>🌸 Dificultades en la lactancia (sobre todo si se introduce muy pronto) </li>
+    <li>🌸 Más aire durante la succión → gases y cólicos  </li>
+     <li>🌸 Menor búsqueda de contacto como vía principal de regulación </li>
+     <li>🌸 Cambios en la cavidad oral si se prolonga en el tiempo (paladar, dientes) </li>
+    </ul>
+    <p>Especialmente cuando se usa <b>antes del primer mes o más allá de los 2 años</b>, donde ya empiezan a verse cambios estructurales en la cavidad bucal: paladar, dientes…</p>
+
+    <h5>Algo que me encuentro más de lo que parece</h5>
+    <p>Frases que me dicen las familias o que les han dicho a las familias: “Es que queda monísimo con el chupete”, “Se ha dado así toda la vida”, “Nos dijeron que lo lleváramos al hospital”…</p>
+     <p>Obviamente no es culpa de las familias, es una <b>clara falta de información.</b></p>
+
+     <h5>Entonces Noelia… ¿qué hago?</h5>
+    <p>No se trata de prohibir ni de generar culpa. Se trata de usarlo con criterio. Desde mi experiencia clínica, te diría:</p>
+     <ul>
+      <li>🌸 Si no lo quiere, está bien. No lo necesita. </li>
+       <li>🌸 No lo ofrezcas por sistema. Observa primero </li>
+        <li>🌸 Prioriza otras formas de regulación: contacto, movimiento, pecho, presencia </li>
+         <li>🌸 Si lo usas, que sea como herramienta puntual, no como base  </li>
+         <li>🌸 Y cuida el tipo de chupete (forma, tamaño, material) </li>
+       </ul>
+      <p><u>Hay más formas de calmar a un bebé, y casi todas pasan por el vínculo.</u></p>
+           
+      <h5>Reflexión Keiki</h5>
+      <p>El chupete no es el problema. El problema es usarlo sin preguntarnos cuándo, cómo y para qué.</p>
+      <p>Acompañar no va de hacerlo perfecto, sino de comprender lo que hay detrás para poder elegir con calma.</p>
+            `;
+
+/* SIDE BAR */
+
+// Mostrar Menú Lateral
+sideBarBtn.addEventListener("click", () => {
+  sideBarBtn.classList.toggle("adjust-btn");
+  sideBar.classList.toggle("slide");
+  plusSign.classList.toggle("hidden");
+  minusSign.classList.toggle("hidden");
+});
+
+// Ocultar Menú Lateral
+document.addEventListener("click", (e) => {
+  if (sideBar.classList.contains("slide")) {
+    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
+      console.log(sideBar.classList);
+      sideBarBtn.classList.toggle("adjust-btn");
+      sideBar.classList.toggle("slide");
+      plusSign.classList.toggle("hidden");
+      minusSign.classList.toggle("hidden");
+    }
+  }
+});
+
+// Ocultar barra lateral al clickar botón
+[
+  subbtn_mbl_chatGPT,
+  subbtn_mbl_redLight,
+  subbtn_mbl_tTime,
+  subbtn_mbl_plasticidad,
+  subbtn_mbl_llanto,
+  subbtn_mbl_cojas,
+  subbtn_mbl_tapar,
+  subbtn_mbl_deformidades,
+  subbtn_mbl_porteo,
+  subbtn_mbl_vacunas,
+  subbtn_mbl_gateo,
+  subbtn_mbl_chupete,
+].forEach((e) => {
+  e.addEventListener("click", () => {
+    sideBar.classList.remove("slide");
+    minusSign.classList.toggle("hidden");
+    plusSign.classList.toggle("hidden");
+    sideBarBtn.classList.toggle("adjust-btn");
+  });
+});
+
+const showSideBar = function (entries) {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      sideBar.classList.add("show-bar");
+    } else {
+      sideBar.classList.remove("show-bar");
+    }
+  });
+};
+
+const sideBarObserver = new IntersectionObserver(showSideBar, {
+  root: null,
+  threshold: 0.05,
+});
+
+sideBarObserver.observe(postText);
+
+/*  ENVIAR EL POST */
+
+// AL CARGAR LA PÁGINA
+document.addEventListener("DOMContentLoaded", () => {
+  postText.insertAdjacentHTML("afterbegin", latestPost);
+  document
+    .querySelector(".header")
+    .style.setProperty("--before-content", "'Publicado el 6 de Noviembre'");
+  document
+    .querySelector(".header")
+    .style.setProperty("--img-position", "center 70%");
+  document
+    .querySelector(".header")
+    .style.setProperty("--image", "url(../public/images/chupete.png)");
+});
+
+// AL SELECCIONAR UN POST
+
+// Chupete
+[subbtn_chupete, subbtn_mbl_chupete].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty("--image", "url(../public/images/chupete.png)");
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 6 de Noviembre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 70%");
+    postText.innerHTML = latestPost;
+  });
+});
+
+// Gateo
+[subbtn_gateo, subbtn_mbl_gateo].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty("--image", "url(../public/images/gateoImg.png)");
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 8 de Octubre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 100%");
+    postText.innerHTML = `<h4>El gateo: ¿hito prescindible o experiencia clave en el desarrollo?</h4>
 
               <p>En 2022, los Centers for Disease Control and Prevention actualizaron su guía de hitos del desarrollo y eliminaron el gateo como hito motor “obligatorio”.</p>
 
@@ -125,100 +306,6 @@ La respuesta larga merece ser explicada.</p>
               <li>•	Piper, M. C., & Darrah, J. (2014). Motor Assessment of the Developing Infant. Elsevier.</li>
             </ul>
             `;
-
-/* SIDE BAR */
-
-// Mostrar Menú Lateral
-sideBarBtn.addEventListener("click", () => {
-  sideBarBtn.classList.toggle("adjust-btn");
-  sideBar.classList.toggle("slide");
-  plusSign.classList.toggle("hidden");
-  minusSign.classList.toggle("hidden");
-});
-
-// Ocultar Menú Lateral
-document.addEventListener("click", (e) => {
-  if (sideBar.classList.contains("slide")) {
-    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
-      console.log(sideBar.classList);
-      sideBarBtn.classList.toggle("adjust-btn");
-      sideBar.classList.toggle("slide");
-      plusSign.classList.toggle("hidden");
-      minusSign.classList.toggle("hidden");
-    }
-  }
-});
-
-// Ocultar barra lateral al clickar botón
-[
-  subbtn_mbl_chatGPT,
-  subbtn_mbl_redLight,
-  subbtn_mbl_tTime,
-  subbtn_mbl_plasticidad,
-  subbtn_mbl_llanto,
-  subbtn_mbl_cojas,
-  subbtn_mbl_tapar,
-  subbtn_mbl_deformidades,
-  subbtn_mbl_porteo,
-  subbtn_mbl_vacunas,
-  subbtn_mbl_gateo,
-].forEach((e) => {
-  e.addEventListener("click", () => {
-    sideBar.classList.remove("slide");
-    minusSign.classList.toggle("hidden");
-    plusSign.classList.toggle("hidden");
-    sideBarBtn.classList.toggle("adjust-btn");
-  });
-});
-
-const showSideBar = function (entries) {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      sideBar.classList.add("show-bar");
-    } else {
-      sideBar.classList.remove("show-bar");
-    }
-  });
-};
-
-const sideBarObserver = new IntersectionObserver(showSideBar, {
-  root: null,
-  threshold: 0.05,
-});
-
-sideBarObserver.observe(postText);
-
-/*  ENVIAR EL POST */
-
-// AL CARGAR LA PÁGINA
-document.addEventListener("DOMContentLoaded", () => {
-  postText.insertAdjacentHTML("afterbegin", latestPost);
-  document
-    .querySelector(".header")
-    .style.setProperty("--before-content", "'Publicado el 8 de Octubre'");
-  document
-    .querySelector(".header")
-    .style.setProperty("--img-position", "center 100%");
-  document
-    .querySelector(".header")
-    .style.setProperty("--image", "url(../public/images/gateoImg.png)");
-});
-
-// AL SELECCIONAR UN POST
-
-// Gateo
-[subbtn_gateo, subbtn_mbl_gateo].forEach((e) => {
-  e.addEventListener("click", () => {
-    document
-      .querySelector(".header")
-      .style.setProperty("--image", "url(../public/images/gateoImg.png)");
-    document
-      .querySelector(".header")
-      .style.setProperty("--before-content", "'Publicado el 8 de Octubrere'");
-    document
-      .querySelector(".header")
-      .style.setProperty("--img-position", "center 100%");
-    postText.innerHTML = latestPost;
   });
 });
 
