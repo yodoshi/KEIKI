@@ -65,7 +65,7 @@ a {
   width: 35vw;
   background-color: var(--color1);
   z-index: 0;
-  opacity: 0;
+  display: none;
   text-align: center;
 }
 
@@ -240,7 +240,7 @@ h4 {
 }
 
 .hidden {
-  max-height: 0; 
+  max-height: 0;
   opacity: 0;
   overflow: hidden;
   transition: 0.5s ease;
@@ -417,7 +417,7 @@ li {
   .mbl-side-bar {
     left: -35vw;
     z-index: 20;
-    opacity: 1;
+    display: block;
   }
 
   .slide {

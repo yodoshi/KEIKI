@@ -16,6 +16,7 @@ const subbtn_porteo = document.getElementById("porteo");
 const subbtn_vacunas = document.getElementById("vacunas");
 const subbtn_gateo = document.getElementById("gateo");
 const subbtn_chupete = document.getElementById("chupete");
+const subbtn_valoracion = document.getElementById("valoracion");
 const subbtn_mbl_redLight = document.getElementById("mbl-LuzRoja");
 const subbtn_mbl_chatGPT = document.getElementById("mbl-ChatGPT");
 const subbtn_mbl_tTime = document.getElementById("mbl-tummyTime");
@@ -28,6 +29,7 @@ const subbtn_mbl_porteo = document.getElementById("mbl-porteo");
 const subbtn_mbl_vacunas = document.getElementById("mbl-vacunas");
 const subbtn_mbl_gateo = document.getElementById("mbl-gateo");
 const subbtn_mbl_chupete = document.getElementById("mbl-chupete");
+const subbtn_mbl_valoracion = document.getElementById("mbl-valoracion");
 const postText = document.querySelector(".text");
 const sideBar = document.querySelector(".mbl-side-bar");
 const sideBarBtn = document.querySelector(".button");
@@ -35,7 +37,184 @@ const plusSign = document.getElementById("plus");
 const minusSign = document.getElementById("minus");
 const footer = document.querySelector(".footer");
 
-const latestPost = `<h4>El chupete: no es el problema… pero tampoco es neutro</h4>
+const latestPost = `<h4>¿Cuándo hacer una valoración fisioterápica a un recién nacido?</h4>
+
+  <p>Hay una frase que escucho muchísimo en consulta. Y probablemente tú también la hayas oído:</p>
+
+  <p><quote><i>No te preocupes, cada bebé tiene su ritmo.</i></quote>
+</p>
+
+<p>Y sí, es verdad. Cada bebé tiene su propia manera de desarrollarse, moverse y descubrir el mundo.</p>
+
+<p>Pero después de acompañar a muchos peques y a muchas familias, he aprendido algo importante: <b>respetar el ritmo de un/a bebé no significa dejar de observarlo</b>. A veces confundimos calma con espera infinita. Y acompañar no es solo "ver qué pasa", también es saber mirar.</p>
+
+<h5>
+  El cuerpo de un/a recién nacido habla muchísimo
+</h5>
+              
+<p>
+Muchas veces, pequeños detalles que parecen "normales" nos cuentan que algo necesita un poco más de acompañamiento. No desde el miedo ni desde la obsesión, sino desde la comprensión.
+</p>
+    
+<p>Porque una valoración fisioterápica no consiste en "buscar problemas". Consiste en entender cómo se está organizando ese/esa bebé desde el inicio. Y muchas veces lo más valioso es poder decirle a una familia: "<i>Todo va bien. Podéis estar tranquilos.</i>" Eso también es cuidar.
+</p>
+
+<h5>¿Y a qué edad? No hay una fecha mágica</h5>
+<p>Una pregunta que me hacen mucho es: <i>"¿Cuándo es el mejor momento para venir?"</i></p>
+ 
+<p>La respuesta sincera es que no hay un calendario único para todos lxs bebés. Depende de cada familia y de cada peque, pero estas pautas orientativas pueden ayudarte:</p>
+   <ul>
+    <li>🌸 <b>Desde las primeras semanas</b>, si hay algún factor que lo aconseje: prematuridad, parto largo o instrumental (con ventosa, fórceps o espátulas) o dificultades persistentes con la succión. </li>
+    <li>🌸 <b>Cuando vemos algo que nos llama la atención:</b> preferencia constante por girar hacia un lado, cabeza que se aplana de un lado, mucha rigidez o mucha flacidez. </li>
+    <li>🌸 <b>Hacia los 2-4 meses, si quieres una visita preventiva:</b> para resolver dudas sobre posturas, manejo o cómo va madurando su movimiento. Aquí no buscamos ningún problema, solo acompañar.</li>
+    <li>🌸 <b>En cualquier momento, si sientes que algo no cuadra.</b> Esa intuición ya es motivo suficiente para consultar. </li>
+  </ul>
+
+<h5>"Ya se le pasará" no siempre es la mejor respuesta</h5>
+  <p>
+  La mayoría de las veces no hablamos de situaciones graves, sino de pequeños desequilibrios o dificultades. <b>Observarlos a tiempo permite detectarlos y acompañarlos de forma más sencilla,</b> porque el sistema nervioso del/de la bebé está en pleno momento de adaptación y aprendizaje. No es intervenir por alarmismo: es observar con criterio.
+  </p>
+  <p>Cuando encontramos signos que lo requieren, como un tono muscular muy alterado o una asimetría muy marcada, trabajamos de la mano de su pediatra.</p>
+
+<h5>La fisioterapia pediátrica también puede ser preventiva</h5>
+  <p>Como ya he comentado, no hace falta esperar a que algo vaya mal. A veces la fisioterapia pediátrica es:</p>
+  <ul>
+    <li>🌸 Orientar y tranquilizar </li>
+    <li>🌸 Resolver dudas </li>
+    <li>🌸 Enseñar formas más cómodas de manejo </li>
+    <li>🌸 Mejorar la experiencia corporal del/de la bebé </li>
+    <li>🌸 Dar herramientas a la familia </li>
+  </ul>
+  <p>Porque criar con información y comprensión cambia mucho la vivencia de los primeros meses.</p>
+           
+  <h5>Aprender a mirar</h5>
+  <p>Quizá no se trata de obsesionarnos, sino de aprender a mirar desde un lugar más tranquilo y consciente. Porque sí: cada bebé tiene su ritmo. Pero también merece que alguien observe cómo está construyendo ese camino. Y muchas veces, llegar a tiempo no cambia solo el desarrollo: también cambia la tranquilidad con la que una familia vive todo el proceso.</p>
+
+
+  <h5>Referencias</h5>
+  <p>
+            
+            <a href="https://pubmed.ncbi.nlm.nih.gov/36362524/">•	Malak R. et al. – The Importance of Monitoring Neurodevelopmental Outcomes for Preterm Infants (AIMS, GMA, ASQ-3)</a><br>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/38256398/">•	Parau D. et al. – Physiotherapy Intervention on Premature Infants: A Pilot Study</a><br>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/24294064/">•	Dosman CF. et al. – Evidence-based Milestone Ages for Developmental Surveillance </a><br>
+            <a href="https://www.bradfordvts.co.uk/wp-content/onlineresources/clinical-knowledge/paediatrics/Newborn%20Examination%20Handbook%20by%20Ireland.pdf?_wpnonce=54d68daf2d">•	The Newborn Clinical Examination Handbook </a>
+            </p>
+            `;
+
+/* SIDE BAR */
+
+// Mostrar Menú Lateral
+sideBarBtn.addEventListener("click", () => {
+  sideBarBtn.classList.toggle("adjust-btn");
+  sideBar.classList.toggle("slide");
+  plusSign.classList.toggle("hidden");
+  minusSign.classList.toggle("hidden");
+});
+
+// Ocultar Menú Lateral
+document.addEventListener("click", (e) => {
+  if (sideBar.classList.contains("slide")) {
+    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
+      console.log(sideBar.classList);
+      sideBarBtn.classList.toggle("adjust-btn");
+      sideBar.classList.toggle("slide");
+      plusSign.classList.toggle("hidden");
+      minusSign.classList.toggle("hidden");
+    }
+  }
+});
+
+// Ocultar barra lateral al clickar botón
+[
+  subbtn_mbl_chatGPT,
+  subbtn_mbl_redLight,
+  subbtn_mbl_tTime,
+  subbtn_mbl_plasticidad,
+  subbtn_mbl_llanto,
+  subbtn_mbl_cojas,
+  subbtn_mbl_tapar,
+  subbtn_mbl_deformidades,
+  subbtn_mbl_porteo,
+  subbtn_mbl_vacunas,
+  subbtn_mbl_gateo,
+  subbtn_mbl_chupete,
+  subbtn_mbl_valoracion,
+].forEach((e) => {
+  e.addEventListener("click", () => {
+    sideBar.classList.remove("slide");
+    minusSign.classList.toggle("hidden");
+    plusSign.classList.toggle("hidden");
+    sideBarBtn.classList.toggle("adjust-btn");
+  });
+});
+
+const showSideBar = function (entries) {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      sideBar.classList.add("show-bar");
+    } else {
+      sideBar.classList.remove("show-bar");
+    }
+  });
+};
+
+const sideBarObserver = new IntersectionObserver(showSideBar, {
+  root: null,
+  threshold: 0.05,
+});
+
+sideBarObserver.observe(postText);
+
+/*  ENVIAR EL POST */
+
+// AL CARGAR LA PÁGINA
+document.addEventListener("DOMContentLoaded", () => {
+  postText.insertAdjacentHTML("afterbegin", latestPost);
+  document
+    .querySelector(".header")
+    .style.setProperty("--before-content", "'Publicado el 26 de Noviembre'");
+  document
+    .querySelector(".header")
+    .style.setProperty("--img-position", "center 50%");
+  document
+    .querySelector(".header")
+    .style.setProperty("--image", "url(../public/images/blog_valoracion.png)");
+});
+
+// AL SELECCIONAR UN POST
+
+// Valoración
+[subbtn_valoracion, subbtn_mbl_valoracion].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty(
+        "--image",
+        "url(../public/images/blog_valoracion.png)"
+      );
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 26 de Noviembre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 50%");
+    postText.innerHTML = latestPost;
+  });
+});
+
+// Chupete
+[subbtn_chupete, subbtn_mbl_chupete].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty("--image", "url(../public/images/chupete.png)");
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 6 de Noviembre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 70%");
+    postText.innerHTML = `<h4>El chupete: no es el problema… pero tampoco es neutro</h4>
 
   <p>¿Lo estás usando porque ayuda… o porque no sabes qué más hacer en ese momento?</p>
 
@@ -104,101 +283,6 @@ Es entender que no siempre calma… a veces simplemente silencia.
       <p>El chupete no es el problema. El problema es usarlo sin preguntarnos cuándo, cómo y para qué.</p>
       <p>Acompañar no va de hacerlo perfecto, sino de comprender lo que hay detrás para poder elegir con calma.</p>
             `;
-
-/* SIDE BAR */
-
-// Mostrar Menú Lateral
-sideBarBtn.addEventListener("click", () => {
-  sideBarBtn.classList.toggle("adjust-btn");
-  sideBar.classList.toggle("slide");
-  plusSign.classList.toggle("hidden");
-  minusSign.classList.toggle("hidden");
-});
-
-// Ocultar Menú Lateral
-document.addEventListener("click", (e) => {
-  if (sideBar.classList.contains("slide")) {
-    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
-      console.log(sideBar.classList);
-      sideBarBtn.classList.toggle("adjust-btn");
-      sideBar.classList.toggle("slide");
-      plusSign.classList.toggle("hidden");
-      minusSign.classList.toggle("hidden");
-    }
-  }
-});
-
-// Ocultar barra lateral al clickar botón
-[
-  subbtn_mbl_chatGPT,
-  subbtn_mbl_redLight,
-  subbtn_mbl_tTime,
-  subbtn_mbl_plasticidad,
-  subbtn_mbl_llanto,
-  subbtn_mbl_cojas,
-  subbtn_mbl_tapar,
-  subbtn_mbl_deformidades,
-  subbtn_mbl_porteo,
-  subbtn_mbl_vacunas,
-  subbtn_mbl_gateo,
-  subbtn_mbl_chupete,
-].forEach((e) => {
-  e.addEventListener("click", () => {
-    sideBar.classList.remove("slide");
-    minusSign.classList.toggle("hidden");
-    plusSign.classList.toggle("hidden");
-    sideBarBtn.classList.toggle("adjust-btn");
-  });
-});
-
-const showSideBar = function (entries) {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      sideBar.classList.add("show-bar");
-    } else {
-      sideBar.classList.remove("show-bar");
-    }
-  });
-};
-
-const sideBarObserver = new IntersectionObserver(showSideBar, {
-  root: null,
-  threshold: 0.05,
-});
-
-sideBarObserver.observe(postText);
-
-/*  ENVIAR EL POST */
-
-// AL CARGAR LA PÁGINA
-document.addEventListener("DOMContentLoaded", () => {
-  postText.insertAdjacentHTML("afterbegin", latestPost);
-  document
-    .querySelector(".header")
-    .style.setProperty("--before-content", "'Publicado el 6 de Noviembre'");
-  document
-    .querySelector(".header")
-    .style.setProperty("--img-position", "center 70%");
-  document
-    .querySelector(".header")
-    .style.setProperty("--image", "url(../public/images/chupete.png)");
-});
-
-// AL SELECCIONAR UN POST
-
-// Chupete
-[subbtn_chupete, subbtn_mbl_chupete].forEach((e) => {
-  e.addEventListener("click", () => {
-    document
-      .querySelector(".header")
-      .style.setProperty("--image", "url(../public/images/chupete.png)");
-    document
-      .querySelector(".header")
-      .style.setProperty("--before-content", "'Publicado el 6 de Noviembre'");
-    document
-      .querySelector(".header")
-      .style.setProperty("--img-position", "center 70%");
-    postText.innerHTML = latestPost;
   });
 });
 
