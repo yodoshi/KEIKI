@@ -17,6 +17,7 @@ const subbtn_vacunas = document.getElementById("vacunas");
 const subbtn_gateo = document.getElementById("gateo");
 const subbtn_chupete = document.getElementById("chupete");
 const subbtn_valoracion = document.getElementById("valoracion");
+const subbtn_menstruacion = document.getElementById("menstruacion");
 const subbtn_mbl_redLight = document.getElementById("mbl-LuzRoja");
 const subbtn_mbl_chatGPT = document.getElementById("mbl-ChatGPT");
 const subbtn_mbl_tTime = document.getElementById("mbl-tummyTime");
@@ -30,6 +31,7 @@ const subbtn_mbl_vacunas = document.getElementById("mbl-vacunas");
 const subbtn_mbl_gateo = document.getElementById("mbl-gateo");
 const subbtn_mbl_chupete = document.getElementById("mbl-chupete");
 const subbtn_mbl_valoracion = document.getElementById("mbl-valoracion");
+const subbtn_mbl_menstruacion = document.getElementById("mbl-menstruacion");
 const postText = document.querySelector(".text");
 const sideBar = document.querySelector(".mbl-side-bar");
 const sideBarBtn = document.querySelector(".button");
@@ -37,7 +39,340 @@ const plusSign = document.getElementById("plus");
 const minusSign = document.getElementById("minus");
 const footer = document.querySelector(".footer");
 
-const latestPost = `<h4>¿Cuándo hacer una valoración fisioterápica a un recién nacido?</h4>
+const latestPost = `<h4>Menstruar no tiene que doler: lo que tu plato puede (y no puede) hacer</h4>
+
+<h5>
+  ¿Sabías que lo que comes puede influir en el dolor y el sangrado de la regla?
+</h5>
+
+<p>Hay algo que veo muchísimo, tanto en consulta como fuera de ella.</p>
+
+<p>
+Muchas mujeres han normalizado:
+</p>
+
+<ul>
+    <li>🌸 el dolor menstrual </li>
+    <li>🌸 la inflamación </li>
+    <li>🌸 la fatiga extrema </li>
+    <li>🌸 la sensación de “estar apagadas” durante la regla </li>
+    <li>🌸 o incluso sangrados "muy abundantes" </li>
+  </ul>
+
+<p>Como si menstruar tuviese que doler sí o sí.</p>
+
+<p>Y no.</p>
+        
+<p>
+La regla puede ser molesta. Puede haber cambios hormonales, sensibilidad o cansancio.
+</p>
+    
+<p>
+Pero vivir cada ciclo desde el sufrimiento no debería convertirse en la norma.
+</p>
+
+<p>Y aunque evidentemente no todo depende de la alimentación (porque aquí influyen hormonas, descanso, estrés, patologías como la endometriosis o la adenomiosis, sistema nervioso, inflamación basal y muchos factores más), la evidencia sí nos muestra algo interesante:</p>
+ 
+<p><b>lo que comemos puede modular cómo vive nuestro cuerpo la menstruación.</b></p>
+
+<p>
+  No desde la perfección. No desde la obsesión. Sino desde el acompañamiento fisiológico.
+  </p>
+   
+<h5>La inflamación también habla durante la regla</h5>
+
+<p>
+Parte del dolor menstrual está relacionado con unas sustancias llamadas prostaglandinas.
+</p>
+<p>Las prostaglandinas ayudan al útero a contraerse para expulsar el endometrio. Hasta aquí, todo normal.</p>
+
+<p>El problema aparece cuando hay un exceso de prostaglandinas proinflamatorias:</p>
+<ul>
+  <li>🌸 las contracciones son más intensas </li>
+  <li>🌸 aumenta el dolor </li>
+  <li>🌸 puede haber más sensación de congestión </li>
+  <li>🌸 náuseas </li>
+  <li>🌸 cansancio</li>
+  <li>🌸 e incluso más sensibilidad digestiva</li>
+</ul>
+  <p>Y algunos hábitos alimentarios favorecen precisamente ese estado más inflamatorio.</p>
+
+  <p><i>Entonces… ¿qué puede empeorar el dolor menstrual?</i></p>
+  <p>No significa que estén “prohibidos”.</p>
+  <p>Pero sí que algunas mujeres notan claramente la diferencia cuando los consumen en exceso durante esos días.</p>
+           
+  <h5>🍩 AZÚCARES REFINADOS Y ULTRAPROCESADOS</h5>
+
+  <p>Bollería, snacks industriales, refrescos, productos muy procesados…</p>
+
+  <p>Pueden favorecer:</p>
+<ul>
+  <li>🌸 inflamación sistémica</li>
+  <li>🌸 picos de insulina </li>
+  <li>🌸 un entorno más proinflamatorio </li>
+  <li>🌸 y más sensación de hinchazón y dolor </li>
+</ul>
+
+<p>Y aquí no se trata de culpa. Se trata de entender cómo responde el cuerpo.</p>
+
+<h5>🥓 EMBUTIDOS Y CARNES PROCESADAS (Y LA CARNE ROJA, CON MATICES)</h5>
+
+  <p>Los embutidos y los productos cárnicos ultraprocesados suelen aportar:</p>
+
+  <p>Pueden favorecer:</p>
+<ul>
+  <li>🌸 grasas saturadas</li>
+  <li>🌸 mucho sodio</li>
+  <li>🌸 nitritos </li>
+  <li>🌸 y un desequilibrio entre omega-6 y omega-3 </li>
+</ul>
+
+<p>Con la carne roja en general la evidencia es menos clara. Algunos estudios observacionales sugieren cierta asociación con más dolor menstrual, pero hay que interpretarlo con calma.</p>
+
+<p>¿Significa esto que un filete “causa” dolor menstrual?</p>
+
+<p>No.</p>
+
+<p>Pero una alimentación globalmente proinflamatoria sí puede intensificar:</p>
+
+<ul>
+  <li>🌸 la congestión pélvica</li>
+  <li>🌸 la pesadez</li>
+  <li>🌸 o la percepción de dolor</li>
+</ul>
+
+<h5>☕ CAFÉ Y BEBIDAS ESTIMULANTES</h5>
+
+  <p>Aquí sé que muchas me vais a mirar mal.</p>
+
+  <p>No siempre ocurre, pero en algunas mujeres la cafeína puede empeorar:</p>
+<ul>
+  <li>🌸 la tensión mamaria</li>
+  <li>🌸 el nerviosismo</li>
+  <li>🌸 o la sensibilidad al dolor</li>
+</ul>
+
+<p>Especialmente en los primeros días del ciclo.</p>
+
+<p>Y esto no significa eliminar el café para siempre. A veces simplemente reducirlo un poco esos días ya marca diferencia.</p>
+
+<h5>🍷 ALCOHOL</h5>
+ <p>El alcohol puede:</p>
+<ul>
+  <li>🌸 aumentar la inflamación</li>
+  <li>🌸 empeorar la fatiga</li>
+  <li>🌸 influir en la coagulación</li>
+  <li>🌸 y, en algunas mujeres, relacionarse con sangrados más intensos</li>
+</ul>
+<p>Además, el cuerpo ya está haciendo un esfuerzo fisiológico importante durante esos días.</p>
+<p>Y muchas veces lo que necesita no es más inflamación… sino apoyo.</p>
+<h5>🧂 ¿Y LA SAL?</h5>
+<p>Esto también me parece interesante porque pocas veces se explica bien.</p>
+<p>La sal no aumenta directamente el sangrado menstrual.</p>
+<p>Pero un exceso de sodio sí favorece:</p>
+<ul>
+  <li>🌸 retención de líquidos</li>
+  <li>🌸 hinchazón</li>
+  <li>🌸 sensación de presión pélvica</li>
+  <li>🌸 dolor lumbar</li>
+  <li>🌸 y pesadez abdominal</li>
+</ul>
+<p>Es decir: a veces no aumenta la cantidad de sangre… pero sí empeora cómo se vive la regla.</p>
+<h5>Y ahora viene la parte importante: LO QUE SÍ PUEDE AYUDAR</h5>
+<p>Porque no se trata solo de “quitar”.</p>
+<p>También se trata de nutrir mejor.</p>
+<h5>🐟 OMEGA-3: PROBABLEMENTE UNO DE LOS GRANDES ALIADOS</h5>
+<p>La evidencia sobre esto es bastante interesante.</p>
+<p>El omega-3 (EPA y DHA), presente en:</p>
+<ul>
+  <li>🌸 pescado azul</li>
+  <li>🌸 nueces</li>
+  <li>🌸 semillas de chía</li>
+  <li>🌸 semillas de lino</li>
+</ul>
+<p>tiene un papel antiinflamatorio, y hay estudios que apuntan a que puede ayudar a modular las prostaglandinas y a aliviar el dolor menstrual.</p>
+<p>Y quiero decir algo importante: <b>el omega-6 no es “el enemigo”.</b></p>
+<p>El problema suele estar en el exceso de omega-6 procedente de ultraprocesados y aceites refinados, sin suficiente omega-3 que lo equilibre.</p>
+<p>Porque en salud hormonal, muchas veces el equilibrio importa más que la restricción extrema.</p>
+<h5>🥬 VERDURAS VERDES Y MAGNESIO</h5>
+<p>Las verduras de hoja verde:</p>
+<ul>
+  <li>🌸 espinacas</li>
+  <li>🌸 kale</li>
+  <li>🌸 rúcula</li>
+  <li>🌸 acelgas</li>
+  <li>🌸 canónigos…</li>
+</ul>
+  <p>aportan magnesio, un mineral muy relacionado con:</p>
+<ul>
+  <li>🌸 la relajación muscular</li>
+  <li>🌸 la función neuromuscular</li>
+  <li>🌸 y la disminución de calambres</li>
+</ul>
+<p>Y sinceramente, el cuerpo femenino agradece muchísimo el magnesio.</p>
+<p>También lo encontramos en semillas de calabaza, semillas de girasol y frutos secos.</p>
+<h5>🥦 CRUCÍFERAS Y SALUD HORMONAL</h5>
+<p>Brócoli, coliflor, coles de Bruselas, romanesco…</p>
+<p>Estas verduras tienen efecto antiinflamatorio y pueden contribuir al metabolismo de los estrógenos.</p>
+<p>No son “milagrosas”, pero sí forman parte de un entorno fisiológico más favorable para el equilibrio hormonal.</p>
+<h5>🩸 HIERRO Y VITAMINA C</h5>
+<p>Cuando hay reglas abundantes, muchas mujeres arrastran cansancio, debilidad o fatiga.</p>
+<p>Y aquí la alimentación puede ayudar bastante.</p>
+<p>Combinar legumbres con vitamina C mejora muchísimo la absorción del hierro vegetal:</p>
+<ul>
+  <li>🌸 lentejas + pimiento</li>
+  <li>🌸 garbanzos + cítricos</li>
+  <li>🌸 espinacas + limón…</li>
+</ul>
+<p>Eso sí: si tus reglas son abundantes y te notas muy cansada, no des por hecho que es “falta de hierro”. Lo ideal es hacer una analítica (con ferritina) antes de suplementar.</p>
+<h5>🍓 FRUTOS ROJOS Y GRANADA</h5>
+<p>Aportan antioxidantes que ayudan a proteger los vasos sanguíneos y a modular la inflamación.</p>
+<p>Pequeños aliados que además entran muy fácil en el día a día.</p>
+<h5>🍵 PEQUEÑOS GESTOS QUE TAMBIÉN ACOMPAÑAN</h5>
+<p>A veces pensamos que cuidar el ciclo requiere hacer cambios enormes.</p>
+<p>Y no siempre.</p>
+<p>Hay cosas pequeñas que pueden ayudar:</p>
+<ul>
+  <li>🌸 infusiones de jengibre</li>
+  <li>🌸 té verde</li>
+  <li>🌸 aceite de oliva virgen extra como grasa principal</li>
+  <li>🌸 hidratarte bien</li>
+  <li>🌸 dormir mejor</li>
+  <li>🌸 bajar un poco el ritmo esos días</li>
+</ul>
+<p>Porque el cuerpo menstrual no siempre necesita exigencia.</p>
+<p>A veces necesita apoyo.</p>
+<p>Un recordatorio que no quiero que se me pase: LA ALIMENTACIÓN ACOMPAÑA, PERO NO LO RESUELVE TODO.</p>
+<p>Si el dolor te limita en tu día a día, te hace faltar al trabajo, los analgésicos no te alivian o tus sangrados son muy abundantes, no es algo que debas aguantar. Consúltalo, porque puede haber una causa de fondo, como endometriosis o adenomiosis, que merece valoración y tratamiento.</p>
+<h5>Y quizá aquí está lo más importante de todo:</h5>
+<p>No se trata de comer “perfecto”.</p>
+<p>Ni de vivir la regla desde el control.</p>
+<p>Ni de culpabilizarte por tomarte un dulce, un café o una pizza.</p>
+<p>Se trata más bien de entender algo: el cuerpo femenino cambia constantemente… y acompañarlo mejor también puede cambiar cómo vivimos nuestro ciclo.</p>
+<p>Porque a veces la diferencia no está en hacer algo extremo.</p>
+<p>Está en empezar a escuchar lo que el cuerpo lleva tiempo intentando decir.</p>`;
+
+/* SIDE BAR */
+
+// Mostrar Menú Lateral
+sideBarBtn.addEventListener("click", () => {
+  sideBarBtn.classList.toggle("adjust-btn");
+  sideBar.classList.toggle("slide");
+  plusSign.classList.toggle("hidden");
+  minusSign.classList.toggle("hidden");
+});
+
+// Ocultar Menú Lateral
+document.addEventListener("click", (e) => {
+  if (sideBar.classList.contains("slide")) {
+    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
+      console.log(sideBar.classList);
+      sideBarBtn.classList.toggle("adjust-btn");
+      sideBar.classList.toggle("slide");
+      plusSign.classList.toggle("hidden");
+      minusSign.classList.toggle("hidden");
+    }
+  }
+});
+
+// Ocultar barra lateral al clickar botón
+[
+  subbtn_mbl_chatGPT,
+  subbtn_mbl_redLight,
+  subbtn_mbl_tTime,
+  subbtn_mbl_plasticidad,
+  subbtn_mbl_llanto,
+  subbtn_mbl_cojas,
+  subbtn_mbl_tapar,
+  subbtn_mbl_deformidades,
+  subbtn_mbl_porteo,
+  subbtn_mbl_vacunas,
+  subbtn_mbl_gateo,
+  subbtn_mbl_chupete,
+  subbtn_mbl_valoracion,
+  subbtn_mbl_menstruacion,
+].forEach((e) => {
+  e.addEventListener("click", () => {
+    sideBar.classList.remove("slide");
+    minusSign.classList.toggle("hidden");
+    plusSign.classList.toggle("hidden");
+    sideBarBtn.classList.toggle("adjust-btn");
+  });
+});
+
+const showSideBar = function (entries) {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      sideBar.classList.add("show-bar");
+    } else {
+      sideBar.classList.remove("show-bar");
+    }
+  });
+};
+
+const sideBarObserver = new IntersectionObserver(showSideBar, {
+  root: null,
+  threshold: 0.05,
+});
+
+sideBarObserver.observe(postText);
+
+/*  ENVIAR EL POST */
+
+// AL CARGAR LA PÁGINA
+document.addEventListener("DOMContentLoaded", () => {
+  postText.insertAdjacentHTML("afterbegin", latestPost);
+  document
+    .querySelector(".header")
+    .style.setProperty("--before-content", "'Publicado el 11 de Diciembre'");
+  document
+    .querySelector(".header")
+    .style.setProperty("--img-position", "center 70%");
+  document
+    .querySelector(".header")
+    .style.setProperty(
+      "--image",
+      "url(../public/images/blog_menstruacion.png)"
+    );
+});
+
+// AL SELECCIONAR UN POST
+
+// Menstruacion
+[subbtn_menstruacion, subbtn_mbl_menstruacion].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty(
+        "--image",
+        "url(../public/images/blog_menstruacion.png)"
+      );
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 11 de Diciembrre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 70%");
+    postText.innerHTML = latestPost;
+  });
+});
+
+// Valoración
+[subbtn_valoracion, subbtn_mbl_valoracion].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty(
+        "--image",
+        "url(../public/images/blog_valoracion.png)"
+      );
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 26 de Noviembre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 50%");
+    postText.innerHTML = `<h4>¿Cuándo hacer una valoración fisioterápica a un recién nacido?</h4>
 
   <p>Hay una frase que escucho muchísimo en consulta. Y probablemente tú también la hayas oído:</p>
 
@@ -100,105 +435,6 @@ Muchas veces, pequeños detalles que parecen "normales" nos cuentan que algo nec
             <a href="https://www.bradfordvts.co.uk/wp-content/onlineresources/clinical-knowledge/paediatrics/Newborn%20Examination%20Handbook%20by%20Ireland.pdf?_wpnonce=54d68daf2d">•	The Newborn Clinical Examination Handbook </a>
             </p>
             `;
-
-/* SIDE BAR */
-
-// Mostrar Menú Lateral
-sideBarBtn.addEventListener("click", () => {
-  sideBarBtn.classList.toggle("adjust-btn");
-  sideBar.classList.toggle("slide");
-  plusSign.classList.toggle("hidden");
-  minusSign.classList.toggle("hidden");
-});
-
-// Ocultar Menú Lateral
-document.addEventListener("click", (e) => {
-  if (sideBar.classList.contains("slide")) {
-    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
-      console.log(sideBar.classList);
-      sideBarBtn.classList.toggle("adjust-btn");
-      sideBar.classList.toggle("slide");
-      plusSign.classList.toggle("hidden");
-      minusSign.classList.toggle("hidden");
-    }
-  }
-});
-
-// Ocultar barra lateral al clickar botón
-[
-  subbtn_mbl_chatGPT,
-  subbtn_mbl_redLight,
-  subbtn_mbl_tTime,
-  subbtn_mbl_plasticidad,
-  subbtn_mbl_llanto,
-  subbtn_mbl_cojas,
-  subbtn_mbl_tapar,
-  subbtn_mbl_deformidades,
-  subbtn_mbl_porteo,
-  subbtn_mbl_vacunas,
-  subbtn_mbl_gateo,
-  subbtn_mbl_chupete,
-  subbtn_mbl_valoracion,
-].forEach((e) => {
-  e.addEventListener("click", () => {
-    sideBar.classList.remove("slide");
-    minusSign.classList.toggle("hidden");
-    plusSign.classList.toggle("hidden");
-    sideBarBtn.classList.toggle("adjust-btn");
-  });
-});
-
-const showSideBar = function (entries) {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      sideBar.classList.add("show-bar");
-    } else {
-      sideBar.classList.remove("show-bar");
-    }
-  });
-};
-
-const sideBarObserver = new IntersectionObserver(showSideBar, {
-  root: null,
-  threshold: 0.05,
-});
-
-sideBarObserver.observe(postText);
-
-/*  ENVIAR EL POST */
-
-// AL CARGAR LA PÁGINA
-document.addEventListener("DOMContentLoaded", () => {
-  postText.insertAdjacentHTML("afterbegin", latestPost);
-  document
-    .querySelector(".header")
-    .style.setProperty("--before-content", "'Publicado el 26 de Noviembre'");
-  document
-    .querySelector(".header")
-    .style.setProperty("--img-position", "center 50%");
-  document
-    .querySelector(".header")
-    .style.setProperty("--image", "url(../public/images/blog_valoracion.png)");
-});
-
-// AL SELECCIONAR UN POST
-
-// Valoración
-[subbtn_valoracion, subbtn_mbl_valoracion].forEach((e) => {
-  e.addEventListener("click", () => {
-    document
-      .querySelector(".header")
-      .style.setProperty(
-        "--image",
-        "url(../public/images/blog_valoracion.png)"
-      );
-    document
-      .querySelector(".header")
-      .style.setProperty("--before-content", "'Publicado el 26 de Noviembre'");
-    document
-      .querySelector(".header")
-      .style.setProperty("--img-position", "center 50%");
-    postText.innerHTML = latestPost;
   });
 });
 
