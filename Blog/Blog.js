@@ -2,6 +2,7 @@
 
 const bar = document.querySelector(".bar");
 const list = document.querySelector(".list");
+const malama = document.getElementById("malama");
 const bar2026_btn = document.getElementById("btn2026");
 const bar2026_sublist = document.querySelector(".sublist");
 const subbtn_redLight = document.getElementById("LuzRoja");
@@ -18,6 +19,7 @@ const subbtn_gateo = document.getElementById("gateo");
 const subbtn_chupete = document.getElementById("chupete");
 const subbtn_valoracion = document.getElementById("valoracion");
 const subbtn_menstruacion = document.getElementById("menstruacion");
+const subbtn_lecheMaterna = document.getElementById("lecheMaterna");
 const subbtn_mbl_redLight = document.getElementById("mbl-LuzRoja");
 const subbtn_mbl_chatGPT = document.getElementById("mbl-ChatGPT");
 const subbtn_mbl_tTime = document.getElementById("mbl-tummyTime");
@@ -32,6 +34,7 @@ const subbtn_mbl_gateo = document.getElementById("mbl-gateo");
 const subbtn_mbl_chupete = document.getElementById("mbl-chupete");
 const subbtn_mbl_valoracion = document.getElementById("mbl-valoracion");
 const subbtn_mbl_menstruacion = document.getElementById("mbl-menstruacion");
+const subbtn_mbl_lecheMaterna = document.getElementById("mbl-lecheMaterna");
 const postText = document.querySelector(".text");
 const sideBar = document.querySelector(".mbl-side-bar");
 const sideBarBtn = document.querySelector(".button");
@@ -39,7 +42,289 @@ const plusSign = document.getElementById("plus");
 const minusSign = document.getElementById("minus");
 const footer = document.querySelector(".footer");
 
-const latestPost = `<h4>Menstruar no tiene que doler: lo que tu plato puede (y no puede) hacer</h4>
+const latestPost = `<h4>LECHE MATERNA: Una de las cosas más increíbles de la biología humana</h4>
+
+<p>
+A día de hoy, me sigue pareciendo fascinante incluso después de años estudiando desarrollo infantil, maternidad y fisiología: la leche materna no es un alimento "fijo".
+</p>
+
+<p>
+No sale igual todos los días. Ni siquiera durante una misma toma.<b> La leche cambia, se adapta y responde</b>. Y cuando entiendes esto, empiezas a mirar la lactancia desde un lugar completamente distinto.
+</p>
+
+<p>
+Porque no hablamos solo de nutrición. Hablamos de <u>un sistema biológico vivo entre una madre y su bebé.</u>
+</p>
+
+<p>
+Antes de todo, la evidencia sobre sus beneficios es sólida sí, pero la lactancia NUNCA debería definir el valor de una madre.
+</p>
+   
+<h5>
+La leche materna es dinámica, no estática
+</h5>
+
+<p>
+A veces pensamos en ella como si fuera simplemente “comida”. Pero en realidad, la leche materna es un fluido biológico complejo y profundamente inteligente, con nutrientes y componentes bioactivos que cambian.
+</p>
+
+<p>Su composición puede variar según:</p>
+
+<ul>
+  <li>🌸 La edad del bebé  </li>
+  <li>🌸 Si ha nacido prematuro/a</li>
+  <li>🌸 El momento del día  </li>
+  <li>🌸 La duración de la toma </li>
+  <li>🌸 La demanda de succión </li>
+  <li>🌸 E incluso, ¡el estado inmunológico del peque!</li>
+</ul>
+
+<p>
+De hecho, diferentes investigaciones llevan años mostrando cómo la leche materna modifica componentes inmunológicos y nutricionales dependiendo de las necesidades del bebé.
+</p>
+
+<p>Y sinceramente… el cuerpo humano a veces parece ciencia ficción.</p>
+
+<h5>No es igual al inicio de la toma que al final</h5>
+
+<p>
+Esto muchas familias no lo saben. La leche del inicio suele ser más acuosa y, a medida que avanza la toma, aumenta su contenido en grasa. Es un cambio gradual, no hay "dos leches" separadas.
+</p>
+
+<p>
+No hace falta controlarlo ni medirlo: el/la bebé y el pecho lo regulan juntos. El pecho no solo alimenta. También regula.
+</p>
+
+<h5>Y por la noche… también cambia</h5>
+
+<p><i>Esto me parece especialmente bonito.</i></p>
+
+<p>
+Durante la noche, la leche materna contiene más <b>melatonina</b>, una hormona relacionada con la regulación del sueño y los ritmos circadianos.
+</p>
+
+<p>
+Como si el cuerpo materno y el/la bebé siguieran conversando incluso en mitad de la madrugada… Porque muchas veces la biología del vínculo ocurre en cosas que no vemos.
+</p>
+
+<h5>El calostro: pequeño en cantidad, enorme en función</h5>
+
+<p>El calostro es esa primera leche que aparece tras el parto. A veces preocupa porque "sale poca cantidad", pero el estómago de un/a recién nacido es muy pequeño y esa cantidad es la adecuada para él/ella...</p>
+
+<p>
+Además, es rico en proteínas, factores inmunológicos, vitaminas liposolubles y minerales, y aporta componentes protectores para el intestino y el sistema inmune del bebé.
+</p>
+
+<p>
+<b>No está adaptado para llenar. Está adaptado para proteger. </b>
+</p>
+
+<p>
+Y eso cambia mucho la manera de entender esos primeros días.
+</p>
+
+<h5>“Noelia, ¿de verdad la leche cambia cuando el/la bebé está enfermx?”</h5>
+
+<p>
+Es una de las preguntas que más me hacéis. Y sí: la evidencia apunta a que existe una respuesta inmunológica adaptativa entre el/la bebé y la madre durante la lactancia.
+</p>
+
+<p>
+A través del contacto saliva–pezón, el cuerpo materno puede aumentar ciertos componentes inmunológicos de la leche, como:
+</p>
+
+<ul>
+  <li>🌸 IgA </li>
+  <li>🌸 lactoferina</li>
+  <li>🌸 y leucocitos/li>
+</ul>
+
+<p>Es decir: la leche no solo nutre.</p>
+
+<p>También acompaña inmunológicamente.</p>
+
+<p>Y cuanto más leo sobre esto, más difícil me parece seguir llamándola simplemente “alimentación”.</p>
+
+<h5>
+Hay algo importante que quiero decir aquí
+</h5>
+
+<p>
+Hablar de los beneficios de la lactancia no debería convertirse nunca en hacer sentir menos válida a una madre.
+</p>
+
+<p>
+<u>Y esto para mí es importante escribirlo.</u>
+</p>
+
+<p>
+La evidencia científica muestra beneficios importantes para el/la bebé (inmunológicos, digestivos, orofaciales, hormonales,…) y también para la salud materna además de un posible vínculo con el bienestar emocional de madre e hijo/a.
+</p>
+
+<p>Pero la maternidad no puede reducirse únicamente a cómo se alimenta un/a bebé. Hay madres que desean dar pecho y no pueden. Madres que pueden y no desean. Madres agotadas. Madres atravesadas por dolor, culpa o presión.</p>
+
+<p>
+Y acompañar también significa respetar esa realidad.
+</p>
+
+<h5>La lactancia materna es biología… pero también contexto</h5>
+
+<p>A veces defendemos tanto la evidencia que olvidamos cuidar a quien sostiene esa experiencia. Y una madre cuidada también forma parte del desarrollo de un/a bebé.</p>
+
+<p>Por eso, para mí, hablar de lactancia no debería ir nunca de extremos. Ni idealizar. Ni culpabilizar. Sino informar, comprender y acompañar.</p>
+
+<h5>Quizá lo más increíble de la leche materna no es solo cómo cambia…</h5>
+
+<p>…sino lo que representa.</p>
+
+<p>Un cuerpo que responde.</p>
+
+<p>Un sistema nervioso que se adapta.</p>
+
+<p>Una biología profundamente conectada con el vínculo y la supervivencia.</p>
+
+<p>Y aun así, incluso sabiendo todo esto, creo que lo más importante sigue siendo recordar algo: la lactancia materna puede ser maravillosa cuando se puede y se desea… pero nunca debería definir el valor de una madre.</p>
+
+<p>
+<b>Referencias bibliográficas:</b>
+</p>
+
+<ul>
+  <li>• Hale, T. W., & Hartmann, P. E. (2007). Textbook of Human Lactation. Hale Publishing.</li>
+  <li>•<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3586783/"> <u>Ballard, O., & Morrow, A. L. (2013).</u><a> Human milk composition: nutrients and bioactive factors. Pediatric Clinics of North America, 60(1), 49–74.</li>
+  <li>•<a href="https://pubmed.ncbi.nlm.nih.gov/25505951/"> <u>Hassiotou, F., et al. (2013).</u><a> Breastmilk is a dynamic, bioactive fluid that responds to infant infection. Journal of Human Lactation, 29(3), 266–275. </li>
+  <li>•<a href="https://pubmed.ncbi.nlm.nih.gov/18262736/"> <u>Geddes, D. T., et al. (2008).</u><a> Tongue movement and intra-oral vacuum in breastfeeding infants.<a></li>
+  <li>• World Health Organization (2023). Infant and young child feeding. </li>
+  <li>•<a href="https://pubmed.ncbi.nlm.nih.gov/26869575/"> <u>Victora, C. G., et al. (2016).</u><a> Breastfeeding in the 21st century: epidemiology, mechanisms, and lifelong effect. The Lancet, 387(10017), 475–490. </li>
+  <li>•<a href="https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html"> <u>Centers for Disease Control and Prevention. Breast milk storage guidelines. </u><a></li>
+  <li>•<a href="https://abm.memberclicks.net/assets/DOCUMENTS/PROTOCOLS/8-human-milk-storage-protocol-english.pdf"> <u>Academy of Breastfeeding Medicine. Clinical Protocols on Human Milk Storage.</u><a></li>
+  <li>•<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10631302/"> <u>Modak, A., Ronghe, V., & Gomase, K. P. (2023).</u><a> The psychological benefits of breastfeeding: fostering maternal well-being and child development.</li>
+</ul>
+
+`;
+
+/* SIDE BAR */
+
+// Mostrar Menú Lateral
+sideBarBtn.addEventListener("click", () => {
+  sideBarBtn.classList.toggle("adjust-btn");
+  sideBar.classList.toggle("slide");
+  plusSign.classList.toggle("hidden");
+  minusSign.classList.toggle("hidden");
+});
+
+// Ocultar Menú Lateral
+document.addEventListener("click", (e) => {
+  if (sideBar.classList.contains("slide")) {
+    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
+      console.log(sideBar.classList);
+      sideBarBtn.classList.toggle("adjust-btn");
+      sideBar.classList.toggle("slide");
+      plusSign.classList.toggle("hidden");
+      minusSign.classList.toggle("hidden");
+    }
+  }
+});
+
+// Ocultar barra lateral al clickar botón
+[
+  subbtn_mbl_chatGPT,
+  subbtn_mbl_redLight,
+  subbtn_mbl_tTime,
+  subbtn_mbl_plasticidad,
+  subbtn_mbl_llanto,
+  subbtn_mbl_cojas,
+  subbtn_mbl_tapar,
+  subbtn_mbl_deformidades,
+  subbtn_mbl_porteo,
+  subbtn_mbl_vacunas,
+  subbtn_mbl_gateo,
+  subbtn_mbl_chupete,
+  subbtn_mbl_valoracion,
+  subbtn_mbl_menstruacion,
+  subbtn_mbl_lecheMaterna,
+].forEach((e) => {
+  e.addEventListener("click", () => {
+    sideBar.classList.remove("slide");
+    minusSign.classList.toggle("hidden");
+    plusSign.classList.toggle("hidden");
+    sideBarBtn.classList.toggle("adjust-btn");
+  });
+});
+
+const showSideBar = function (entries) {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      sideBar.classList.add("show-bar");
+    } else {
+      sideBar.classList.remove("show-bar");
+    }
+  });
+};
+
+const sideBarObserver = new IntersectionObserver(showSideBar, {
+  root: null,
+  threshold: 0.05,
+});
+
+sideBarObserver.observe(postText);
+
+/*  ENVIAR EL POST */
+
+// AL CARGAR LA PÁGINA
+document.addEventListener("DOMContentLoaded", () => {
+  postText.insertAdjacentHTML("afterbegin", latestPost);
+  document
+    .querySelector(".header")
+    .style.setProperty("--before-content", "'Publicado el 22 de Diciembre'");
+  document
+    .querySelector(".header")
+    .style.setProperty("--img-position", "center 70%");
+  document
+    .querySelector(".header")
+    .style.setProperty(
+      "--image",
+      "url(../public/images/blog_Leche_materna.png)"
+    );
+});
+
+// AL SELECCIONAR UN POST
+
+// Leche Materna
+[subbtn_lecheMaterna, subbtn_mbl_lecheMaterna].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty(
+        "--image",
+        "url(../public/images/blog_leche_materna.png)"
+      );
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 22 de Diciembrre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 70%");
+    postText.innerHTML = latestPost;
+  });
+});
+
+// Menstruacion
+[subbtn_menstruacion, subbtn_mbl_menstruacion].forEach((e) => {
+  e.addEventListener("click", () => {
+    document
+      .querySelector(".header")
+      .style.setProperty(
+        "--image",
+        "url(../public/images/blog_menstruacion.png)"
+      );
+    document
+      .querySelector(".header")
+      .style.setProperty("--before-content", "'Publicado el 11 de Diciembrre'");
+    document
+      .querySelector(".header")
+      .style.setProperty("--img-position", "center 70%");
+    postText.innerHTML = `<h4>Menstruar no tiene que doler: lo que tu plato puede (y no puede) hacer</h4>
 
 <h5>
   ¿Sabías que lo que comes puede influir en el dolor y el sangrado de la regla?
@@ -251,109 +536,6 @@ Parte del dolor menstrual está relacionado con unas sustancias llamadas prostag
 <p>Se trata más bien de entender algo: el cuerpo femenino cambia constantemente… y acompañarlo mejor también puede cambiar cómo vivimos nuestro ciclo.</p>
 <p>Porque a veces la diferencia no está en hacer algo extremo.</p>
 <p>Está en empezar a escuchar lo que el cuerpo lleva tiempo intentando decir.</p>`;
-
-/* SIDE BAR */
-
-// Mostrar Menú Lateral
-sideBarBtn.addEventListener("click", () => {
-  sideBarBtn.classList.toggle("adjust-btn");
-  sideBar.classList.toggle("slide");
-  plusSign.classList.toggle("hidden");
-  minusSign.classList.toggle("hidden");
-});
-
-// Ocultar Menú Lateral
-document.addEventListener("click", (e) => {
-  if (sideBar.classList.contains("slide")) {
-    if (!sideBar.contains(e.target) && !sideBarBtn.contains(e.target)) {
-      console.log(sideBar.classList);
-      sideBarBtn.classList.toggle("adjust-btn");
-      sideBar.classList.toggle("slide");
-      plusSign.classList.toggle("hidden");
-      minusSign.classList.toggle("hidden");
-    }
-  }
-});
-
-// Ocultar barra lateral al clickar botón
-[
-  subbtn_mbl_chatGPT,
-  subbtn_mbl_redLight,
-  subbtn_mbl_tTime,
-  subbtn_mbl_plasticidad,
-  subbtn_mbl_llanto,
-  subbtn_mbl_cojas,
-  subbtn_mbl_tapar,
-  subbtn_mbl_deformidades,
-  subbtn_mbl_porteo,
-  subbtn_mbl_vacunas,
-  subbtn_mbl_gateo,
-  subbtn_mbl_chupete,
-  subbtn_mbl_valoracion,
-  subbtn_mbl_menstruacion,
-].forEach((e) => {
-  e.addEventListener("click", () => {
-    sideBar.classList.remove("slide");
-    minusSign.classList.toggle("hidden");
-    plusSign.classList.toggle("hidden");
-    sideBarBtn.classList.toggle("adjust-btn");
-  });
-});
-
-const showSideBar = function (entries) {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      sideBar.classList.add("show-bar");
-    } else {
-      sideBar.classList.remove("show-bar");
-    }
-  });
-};
-
-const sideBarObserver = new IntersectionObserver(showSideBar, {
-  root: null,
-  threshold: 0.05,
-});
-
-sideBarObserver.observe(postText);
-
-/*  ENVIAR EL POST */
-
-// AL CARGAR LA PÁGINA
-document.addEventListener("DOMContentLoaded", () => {
-  postText.insertAdjacentHTML("afterbegin", latestPost);
-  document
-    .querySelector(".header")
-    .style.setProperty("--before-content", "'Publicado el 11 de Diciembre'");
-  document
-    .querySelector(".header")
-    .style.setProperty("--img-position", "center 70%");
-  document
-    .querySelector(".header")
-    .style.setProperty(
-      "--image",
-      "url(../public/images/blog_menstruacion.png)"
-    );
-});
-
-// AL SELECCIONAR UN POST
-
-// Menstruacion
-[subbtn_menstruacion, subbtn_mbl_menstruacion].forEach((e) => {
-  e.addEventListener("click", () => {
-    document
-      .querySelector(".header")
-      .style.setProperty(
-        "--image",
-        "url(../public/images/blog_menstruacion.png)"
-      );
-    document
-      .querySelector(".header")
-      .style.setProperty("--before-content", "'Publicado el 11 de Diciembrre'");
-    document
-      .querySelector(".header")
-      .style.setProperty("--img-position", "center 70%");
-    postText.innerHTML = latestPost;
   });
 });
 
@@ -1681,6 +1863,7 @@ observer.observe(bar);
 window.addEventListener("scroll", () => {
   const listRect = list.getBoundingClientRect();
   const footerRect = footer.getBoundingClientRect();
+  const malamaRect = malama.getBoundingClientRect();
 
-  list.classList.toggle("hardHidden", listRect.bottom >= footerRect.top);
+  list.classList.toggle("hardHidden", listRect.bottom >= malamaRect.top);
 });
